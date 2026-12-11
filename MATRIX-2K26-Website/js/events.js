@@ -204,7 +204,8 @@ const eventsData = [
         description: 'Showcase your creativity and precision in prompt engineering. Build effective prompts and solve challenges using AI tools.',
         iconClass: 'fas fa-wand-magic-sparkles',
         image: 'images/prompt-verse.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLScAFydinYI4ukTakbC31kqzCDRjlWJBQMWZLX9pm4Y8Lhvbiw/viewform?usp=dialog',
+        openInNewTab: true,
         buttonText: 'Register Team',
         aosDelay: 0
     },
@@ -220,7 +221,8 @@ const eventsData = [
         description: 'Turn innovative ideas into intelligent solutions through an AI-focused challenge.',
         iconClass: 'fas fa-brain',
         image: 'images/innov-ai.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLScAFydinYI4ukTakbC31kqzCDRjlWJBQMWZLX9pm4Y8Lhvbiw/viewform?usp=dialog',
+        openInNewTab: true,
         buttonText: 'Register Team',
         aosDelay: 100
     },
@@ -236,7 +238,8 @@ const eventsData = [
         description: 'Find and fix errors in code snippets. Test your debugging skills, accuracy and speed.',
         iconClass: 'fas fa-bug',
         image: 'images/code-debugging.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLScAFydinYI4ukTakbC31kqzCDRjlWJBQMWZLX9pm4Y8Lhvbiw/viewform?usp=dialog',
+        openInNewTab: true,
         buttonText: 'Register Team',
         aosDelay: 200
     },
@@ -252,7 +255,8 @@ const eventsData = [
         description: 'Work backwards from the given output or logic and write code that reproduces the expected result.',
         iconClass: 'fas fa-code',
         image: 'images/reverse-coding.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLScAFydinYI4ukTakbC31kqzCDRjlWJBQMWZLX9pm4Y8Lhvbiw/viewform?usp=dialog',
+        openInNewTab: true,
         buttonText: 'Register Team',
         aosDelay: 300
     },

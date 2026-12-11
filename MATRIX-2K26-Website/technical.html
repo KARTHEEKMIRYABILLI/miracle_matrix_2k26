@@ -122,7 +122,7 @@
                                 <span><i class="fas fa-tag"></i> ${event.price}</span>
                             </div>
                             <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem; flex-grow: 1;">${event.description}</p>
-                            <button class="btn-outline small-btn" style="width: 100%; margin: 0; margin-top: 10px;" onclick="window.location.href='${event.registrationLink}'">${event.id === 'tech-talks' ? event.buttonText : 'Register'}</button>
+                            <a class="btn-outline small-btn" style="width: 100%; margin: 0; margin-top: 10px;" href="${event.registrationLink}" ${event.openInNewTab ? 'target="_blank" rel="noopener noreferrer"' : ''}>${event.id === 'tech-talks' ? event.buttonText : 'Register'}</a>
                         </div>
                     `).join('');
                 }
