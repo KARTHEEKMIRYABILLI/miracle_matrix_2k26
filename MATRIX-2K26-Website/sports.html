@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Events | MATRIX 2K26</title>
+
+    <!-- Fonts & CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* Sports page category styling */
+
+        .sports-category-title {
+            color: var(--primary);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .sports-category {
+            margin-bottom: 65px;
+        }
+
+        .sports-eligibility {
+            margin-top: 18px;
+            color: rgba(255, 255, 255, 0.75);
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.95rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .sports-eligibility i {
+            color: var(--primary);
+            margin-right: 8px;
+        }
+
+        .sports-event-card {
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            border-radius: 20px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .sports-event-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .sports-event-icon {
+            color: var(--primary);
+            font-size: 1.8rem;
+        }
+
+        .sports-event-card h3 {
+            color: #fff;
+            font-size: 1.35rem;
+            font-weight: 600;
+        }
+
+        .sports-event-card p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            flex-grow: 1;
+        }
+
+        .sports-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        @media (max-width: 600px) {
+            .sports-category-title {
+                font-size: 1.1rem;
+            }
+
+            .sports-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Page Transition -->
+    <div class="page-transition-overlay"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-logo-container">
+            <div class="matrix-loader-mark">M<span>²</span></div>
+            <div class="loader-ring"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <div class="logo-text matrix-wordmark">
+                    <span class="logo-title">MATRIX</span>
+                    <span class="logo-subtitle">MIRACLE FEST · 2K26</span>
+                </div>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="technical.html" class="nav-link">Technical</a>
+                <a href="sports.html" class="nav-link active" style="color: var(--primary);">Sports</a>
+                <a href="cultural.html" class="nav-link">Cultural</a>
+                <a href="index.html#highlights" class="nav-link">Highlights</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="index.html#register" class="btn-neon small-btn">Register</a>
+
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="container section-padding" style="padding-top: 150px; padding-bottom: 45px;">
+
+        <div class="section-title-wrapper">
+
+            <span class="section-subtitle">Play to Win</span>
+
+            <h1 class="section-title">Sports Events</h1>
+
+            <p class="sports-eligibility">
+                <i class="fas fa-graduation-cap"></i>
+                Only for Miracle College Students
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Sports Events -->
+    <section class="container" style="padding-bottom: 80px;">
+
+        <!-- Search -->
+        <div class="event-search-wrapper">
+            <input
+                type="text"
+                id="event-search"
+                class="event-search-input"
+                placeholder="Search sports events..."
+                autocomplete="off">
+
+            <i class="fas fa-search event-search-icon"></i>
+        </div>
+
+        <!-- Boys Events -->
+        <div class="sports-category">
+
+            <h2 class="sports-category-title">
+                Boys Events
+            </h2>
+
+            <div id="sports-boys-container" class="sports-grid"></div>
+
+        </div>
+
+        <!-- Girls Events -->
+        <div class="sports-category">
+
+            <h2 class="sports-category-title">
+                Girls Events
+            </h2>
+
+            <div id="sports-girls-container" class="sports-grid"></div>
+
+        </div>
+
+        <!-- Open Events -->
+        <div class="sports-category">
+
+            <h2 class="sports-category-title">
+                Open Events
+                <span style="font-family: 'Outfit', sans-serif; font-size: 0.75rem; font-weight: 400; letter-spacing: 1px; color: rgba(255,255,255,0.55);">
+                    — BOYS & GIRLS
+                </span>
+            </h2>
+
+            <div id="sports-open-container" class="sports-grid"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>
+                © 2026 MIRACLE × MATRIX 2K26 |
+                Crafted with
+                <i class="fas fa-heart" style="color: var(--secondary);"></i>
+                for the Future
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/events.js"></script>
+
+    <!-- Sports Event Rendering -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            if (typeof eventsData === 'undefined') {
+                console.error('eventsData not found. Check js/events.js');
+                return;
+            }
+
+            const renderEvents = (containerId, subCategory) => {
+
+                const container = document.getElementById(containerId);
+
+                if (!container) return;
+
+                const filteredEvents = eventsData.filter(event =>
+                    event.category === 'sports' &&
+                    event.subCategory === subCategory
+                );
+
+                container.innerHTML = filteredEvents.map(event => `
+                    <div class="glass-panel sports-event-card"
+                        data-event-name="${event.name}"
+                        data-event-desc="${event.description}">
+
+                        <div class="card-glow"></div>
+
+                        <div class="sports-event-icon">
+                            <i class="${event.iconClass}"></i>
+                        </div>
+
+                        <h3>${event.name}</h3>
+
+                        <p>${event.description}</p>
+
+                    </div>
+                `).join('');
+
+            };
+
+            renderEvents('sports-boys-container', 'boys');
+            renderEvents('sports-girls-container', 'girls');
+            renderEvents('sports-open-container', 'open');
+
+        });
+    </script>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
