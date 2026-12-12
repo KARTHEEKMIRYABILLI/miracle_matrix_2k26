@@ -272,7 +272,8 @@ const eventsData = [
         description: 'Present a startup idea, explain the problem it solves and demonstrate its potential impact.',
         iconClass: 'fas fa-lightbulb',
         image: 'images/startup-era.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLSc06EsDNR2Wui0NHqIZFNkspOVIsA4J6wcH9obn_2MN1Zu9aA/viewform?usp=dialog',
+        openInNewTab: true,
         buttonText: 'Register Team',
         aosDelay: 400
     },
@@ -288,7 +289,8 @@ const eventsData = [
         description: 'Participate individually and pitch your startup idea. Solo participation is permitted for this event.',
         iconClass: 'fas fa-user',
         image: 'images/startup-era.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLSc06EsDNR2Wui0NHqIZFNkspOVIsA4J6wcH9obn_2MN1Zu9aA/viewform?usp=dialog',
+        openInNewTab: true,
         buttonText: 'Register Solo',
         aosDelay: 500
     },
