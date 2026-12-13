@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    { "source": "/technical.html", "destination": "/technical", "permanent": true },
+    { "source": "/sports.html", "destination": "/sports", "permanent": true },
+    { "source": "/cultural.html", "destination": "/cultural", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

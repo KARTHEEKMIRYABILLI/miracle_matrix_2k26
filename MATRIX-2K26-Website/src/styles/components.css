@@ -1,0 +1,70 @@
+.site-header { position: sticky; z-index: 30; top: 0; min-height: var(--header-height); display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-inline: max(32px, calc((100% - 1440px) / 2)); border-bottom: 1px solid var(--line); background: rgba(17,17,15,.97); }
+.brand-lockup { display: inline-flex; align-items: center; gap: 10px; flex: 0 0 auto; }
+.brand-lockup img { width: 40px; height: 40px; object-fit: contain; }
+.brand-divider { height: 30px; width: 1px; background: var(--line); }
+.brand-word { font: 26px/.78 var(--display); letter-spacing: .08em; }
+.brand-word small { display: block; margin-top: 6px; color: var(--gold); font: 600 8px/1 var(--body); letter-spacing: .24em; }
+.site-nav { display: flex; align-items: center; gap: clamp(12px, 2vw, 27px); }
+.site-nav > a { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 11px; font-weight: 600; transition: color .18s; }
+.site-nav > a:hover, .site-nav > a[aria-current="page"] { color: var(--gold); }
+.site-nav > .nav-register { min-height: 40px; padding: 0 14px; border: 1px solid var(--gold); color: var(--gold); }
+.site-nav > .nav-register:hover { background: var(--gold); color: var(--ink); }
+.nav-saved span { min-width: 19px; height: 19px; display: grid; place-items: center; background: var(--ink-panel); color: var(--gold); font-size: 9px; }
+.mobile-menu-button { display: none; }
+.site-footer { margin-top: 100px; padding: 25px max(32px, calc((100% - 1440px) / 2)) 18px; border-top: 1px solid var(--line); background: #0c0c0b; }
+.footer-topline, .footer-bottom { display: flex; justify-content: space-between; gap: 18px; color: var(--dim); font-size: 8px; letter-spacing: .16em; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 35px; padding: 38px 0 35px; }
+.footer-brand strong { display: flex; align-items: baseline; gap: 7px; color: var(--gold); font: 42px/.9 var(--display); letter-spacing: .04em; }
+.footer-brand small { color: var(--paper); font: 12px var(--display); letter-spacing: .12em; }
+.footer-brand p, .footer-grid > div > p { margin: 12px 0 0; color: var(--muted); font-size: 11px; }
+.footer-grid h2 { margin: 0 0 12px; color: var(--dim); font-size: 9px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+.footer-grid > div:not(.footer-brand) { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+.footer-grid a { color: var(--muted); font-size: 10px; overflow-wrap: anywhere; }
+.footer-grid a:hover { color: var(--gold); }
+.footer-bottom { padding-top: 13px; border-top: 1px solid #292823; letter-spacing: .04em; }
+.poster-frame { position: relative; min-width: 0; margin: 0; aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); background: #080808; }
+.poster-frame img { width: 100%; height: 100%; object-fit: contain; }
+.poster-frame figcaption { position: absolute; right: 0; bottom: 0; left: 0; display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; background: rgba(10,10,9,.86); color: var(--muted); font-size: 8px; letter-spacing: .13em; }
+.event-dialog { width: min(620px, calc(100% - 30px)); max-height: min(86vh, 760px); padding: 25px; border: 1px solid var(--gold); background: var(--ink-raised); color: var(--paper); }
+.event-dialog::backdrop { background: rgba(0,0,0,.78); }
+.dialog-chrome { display: flex; justify-content: space-between; align-items: center; margin-bottom: 33px; color: var(--dim); font-size: 9px; letter-spacing: .16em; }
+.dialog-close { width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; color: var(--paper); font-size: 25px; }
+.event-dialog h2 { max-width: 13ch; margin: 0; font: 400 clamp(48px, 8vw, 78px)/.88 var(--display); }
+.dialog-description { margin: 19px 0 25px; color: var(--muted); font-size: 13px; }
+.dialog-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; margin: 0; border-top: 1px solid var(--line); }
+.dialog-facts div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.dialog-facts dt { color: var(--dim); font-size: 8px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.dialog-facts dd { margin: 5px 0 0; font-size: 12px; }
+.dialog-actions { margin-top: 23px; }
+.saved-tray { position: fixed; z-index: 35; right: max(18px, calc((100vw - 1440px) / 2)); bottom: 18px; min-width: 225px; display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 12px 13px; border: 1px solid var(--gold); background: var(--ink-raised); box-shadow: 0 10px 35px #0007; }
+.saved-tray div { display: flex; flex-direction: column; }
+.saved-tray small { color: var(--dim); font-size: 7px; letter-spacing: .15em; }
+.saved-tray strong { color: var(--gold); font-size: 12px; }
+.saved-tray a { color: var(--paper); font-size: 10px; font-weight: 700; white-space: nowrap; }
+.saved-tray a:hover { color: var(--gold); }
+@media (max-width: 900px) {
+  .site-header { padding-inline: 22px; }
+  .site-nav { gap: 12px; }
+  .site-nav > a { font-size: 10px; }
+}
+@media (max-width: 760px) {
+  .site-header { padding-inline: 20px; }
+  .brand-lockup img { width: 35px; height: 35px; }
+  .brand-word { font-size: 23px; }
+  .mobile-menu-button { width: 46px; height: 46px; display: flex; flex-direction: column; justify-content: center; gap: 6px; border: 1px solid var(--line); background: transparent; }
+  .mobile-menu-button span { width: 17px; height: 1px; margin-inline: auto; background: var(--paper); }
+  .site-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; padding: 10px 20px 18px; border-bottom: 1px solid var(--line); background: var(--ink); }
+  .site-nav.is-open { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .site-nav > a { min-height: 47px; border-bottom: 1px solid #292823; font-size: 12px; }
+  .site-nav > .nav-register { justify-content: space-between; margin-top: 13px; padding-inline: 12px; }
+  .site-footer { margin-top: 65px; padding: 21px 20px 15px; }
+  .footer-topline { font-size: 7px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 20px; padding: 30px 0 24px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-brand strong { font-size: 35px; }
+  .footer-grid a { font-size: 9px; }
+  .footer-bottom { font-size: 8px; flex-wrap: wrap; }
+  .event-dialog { padding: 19px; }
+  .dialog-chrome { margin-bottom: 23px; }
+  .saved-tray { right: 12px; bottom: 12px; min-width: 200px; }
+}
