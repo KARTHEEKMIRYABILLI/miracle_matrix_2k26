@@ -273,7 +273,6 @@ const eventsData = [
         iconClass: 'fas fa-lightbulb',
         image: 'images/startup-era.jpg',
         registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLSc06EsDNR2Wui0NHqIZFNkspOVIsA4J6wcH9obn_2MN1Zu9aA/viewform?usp=dialog',
-        openInNewTab: true,
         buttonText: 'Register Team',
         aosDelay: 400
     },
@@ -290,7 +289,6 @@ const eventsData = [
         iconClass: 'fas fa-user',
         image: 'images/startup-era.jpg',
         registrationLink: 'https://docs.google.com/forms/d/e/1FAIpQLSc06EsDNR2Wui0NHqIZFNkspOVIsA4J6wcH9obn_2MN1Zu9aA/viewform?usp=dialog',
-        openInNewTab: true,
         buttonText: 'Register Solo',
         aosDelay: 500
     },
@@ -308,7 +306,7 @@ const eventsData = [
         description: 'Present your technical research, concepts or innovative solutions with clarity and confidence.',
         iconClass: 'fas fa-file-lines',
         image: 'images/paper-presentation.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 0
     },
@@ -324,7 +322,7 @@ const eventsData = [
         description: 'Communicate a technical concept or innovative idea through a clear and creative poster.',
         iconClass: 'fas fa-palette',
         image: 'images/poster-presentation.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 100
     },
@@ -340,7 +338,7 @@ const eventsData = [
         description: 'Explore practical, sustainable ideas and technical solutions for a better future.',
         iconClass: 'fas fa-leaf',
         image: 'images/sustainability.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 200
     },
@@ -356,7 +354,7 @@ const eventsData = [
         description: 'A multidisciplinary quiz testing technical knowledge across branches. All four team members must be from different branches.',
         iconClass: 'fas fa-circle-question',
         image: 'images/technical-quiz.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 300
     },
@@ -372,7 +370,7 @@ const eventsData = [
         description: 'Speak confidently and think on your feet in this individual Just A Minute challenge.',
         iconClass: 'fas fa-microphone',
         image: 'images/jam.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Solo',
         aosDelay: 400
     },
@@ -388,7 +386,7 @@ const eventsData = [
         description: 'Apply technical design skills to create and develop 3D models using AutoCAD and 3D-printing concepts.',
         iconClass: 'fas fa-cubes',
         image: 'images/autocad-3d-printing.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 500
     },
@@ -404,7 +402,7 @@ const eventsData = [
         description: 'Discover how artificial intelligence can be applied to real-world core engineering problems.',
         iconClass: 'fas fa-microchip',
         image: 'images/ai-with-core.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 600
     },
@@ -420,7 +418,7 @@ const eventsData = [
         description: 'Design, analyse and complete circuit-based challenges through teamwork and engineering skills.',
         iconClass: 'fas fa-diagram-project',
         image: 'images/circuit-design-sprint.jpg',
-        registrationLink: '#',
+        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 700
     }
