@@ -51,7 +51,7 @@ export default function SiteLayout({ children }) {
           <div className="footer-brand"><strong>MATRIX<small>2K26</small></strong><p>Three days. One campus.<br />Make a mark.</p></div>
           <div><h2>Find us</h2><p>Miracle City, Bhogapuram</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Miracle+Educational+Society+Miracle+City+Bhogapuram" target="_blank" rel="noreferrer">Open map ↗</a></div>
           <div><h2>Talk to us</h2><a href="mailto:miraclematrix1.0@gmail.com">miraclematrix1.0@gmail.com</a><a href="tel:+919390226376">+91 93902266376</a><a href="tel:+919347987934">+91 9347987934</a></div>
-          <div><h2>Follow</h2><a href="https://www.instagram.com/matrix2k26?evlk=MWMxZnBhaHFmbjF5Mw==" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.facebook.com/MiracleEducationalSociety" target="_blank" rel="noreferrer">Facebook ↗</a><a href="https://x.com/mrcl_miracle" target="_blank" rel="noreferrer">X ↗</a></div>
+          <div><h2>Follow</h2><a href="https://www.instagram.com/matrix2k26?evlk=MWMxZnBhaHFmbjF5Mw==" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.facebook.com/MiracleEducationalSociety" target="_blank" rel="noreferrer">Facebook ↗</a><a href="https://x.com/mrcl_miracle" target="_blank" rel="noreferrer">X ↗</a><a href="https://www.linkedin.com/school/miracleedugroup/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://miracle.edu.in/" target="_blank" rel="noopener noreferrer">Website ↗</a></div>
         </div>
         <div className="footer-bottom"><span>© 2026 Miracle Group of Institutions</span><span>Made for MATRIX 2K26</span></div>
       </footer>
