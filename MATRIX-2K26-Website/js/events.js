@@ -173,6 +173,19 @@ const eventsData = [
         buttonText: 'Register Now',
         aosDelay: 200
     },
+    {
+        id: 'badminton',
+        name: 'Badminton (Girls)',
+        category: 'sports',
+        subCategory: 'girls',
+        teamSize: 'Format to be announced',
+        price: 'To be announced',
+        description: 'Compete in a fast-paced badminton match that tests your agility, precision and control.',
+        iconClass: 'fas fa-shuttlecock',
+        registrationLink: '#',
+        buttonText: 'Register',
+        aosDelay: 300
+    },
 
     // TECHNICAL - GENERAL
     {
@@ -389,22 +402,6 @@ const eventsData = [
         registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
         buttonText: 'Register Team',
         aosDelay: 500
-    },
-    {
-        id: 'ai-with-core',
-        name: 'AI with Core',
-        category: 'technical',
-        subCategory: 'core',
-        eligibleBranches: 'ECE, Civil, Mechanical & EEE',
-        teamSize: 'Maximum 4 Members',
-        participation: 'Team',
-        price: '₹100 per team',
-        description: 'Discover how artificial intelligence can be applied to real-world core engineering problems.',
-        iconClass: 'fas fa-microchip',
-        image: 'images/ai-with-core.jpg',
-        registrationLink: 'https://forms.gle/QythBxoVGJSDVn5S7',
-        buttonText: 'Register Team',
-        aosDelay: 600
     },
     {
         id: 'circuit-design-sprint',
