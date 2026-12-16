@@ -15,6 +15,7 @@ test('event source includes the requested sports and technical events', () => {
   assert.equal(events.filter((event) => event.category === 'sports').length, 13);
   assert.equal(events.some((event) => event.id === 'badminton' && event.category === 'sports' && event.subCategory === 'girls'), true);
   assert.equal(events.some((event) => event.id === 'ai-with-core'), false);
+  assert.ok(events.findIndex((event) => event.id === 'badminton') < events.findIndex((event) => event.id === 'relay'));
 });
 
 test('live registration URLs stay attached to their events', () => {

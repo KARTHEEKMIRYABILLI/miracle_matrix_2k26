@@ -115,6 +115,20 @@ const eventsData = [
         buttonText: 'Register Team',
         aosDelay: 100
     },
+    {
+        id: 'badminton',
+        name: 'Badminton (Girls)',
+        category: 'sports',
+        subCategory: 'girls',
+        teamSize: 'Format to be announced',
+        price: 'To be announced',
+        description: 'Compete in a fast-paced badminton match that tests your agility, precision and control.',
+        iconClass: 'fas fa-shuttlecock',
+        registrationLink: '#',
+        buttonText: 'Register',
+        aosDelay: 300
+    },
+    
 
     // SPORTS - OPEN EVENTS
     {
@@ -173,20 +187,6 @@ const eventsData = [
         buttonText: 'Register Now',
         aosDelay: 200
     },
-    {
-        id: 'badminton',
-        name: 'Badminton (Girls)',
-        category: 'sports',
-        subCategory: 'girls',
-        teamSize: 'Format to be announced',
-        price: 'To be announced',
-        description: 'Compete in a fast-paced badminton match that tests your agility, precision and control.',
-        iconClass: 'fas fa-shuttlecock',
-        registrationLink: '#',
-        buttonText: 'Register',
-        aosDelay: 300
-    },
-
     // TECHNICAL - GENERAL
     {
         id: 'tech-talks',
